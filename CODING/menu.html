@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaféHaus | Наше Меню</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">CaféHaus</a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="menu.html" class="active">Меню</a></li>
+                    <li><a href="booking.html">Бронювання</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="booking.html" class="btn btn-secondary">Замовити стіл</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="menu-section" style="padding-top: 140px;">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">Оберіть страву</span>
+                <h2>Наше меню</h2>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="breakfast">Сніданки</button>
+                <button class="tab-btn" data-category="main">Основні страви</button>
+                <button class="tab-btn" data-category="desserts">Десерти</button>
+                <button class="tab-btn" data-category="drinks">Напої</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                
+                <div class="menu-card" data-item-category="breakfast">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=600" alt="Авокадо тост"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Авокадо тост</h3><span class="price">195 ₴</span></div>
+                        <p class="ingredients">Хрусткий хліб, стигле авокадо, яйце пашот, мікрогрін.</p><span class="weight">280 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="breakfast">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?q=80&w=600" alt="Сніданок"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Англійський сніданок</h3><span class="price">240 ₴</span></div>
+                        <p class="ingredients">Яєчня, мисливські ковбаски, бекон, квасоля, печериці, тости.</p><span class="weight">400 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="breakfast">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?q=80&w=600" alt="Вівсянка"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Солодка вівсянка</h3><span class="price">130 ₴</span></div>
+                        <p class="ingredients">Вівсяна каша на молоці, сезонні ягоди, горіхи, мед.</p><span class="weight">300 г</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-item-category="main">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600" alt="Боул"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Боул з лососем</h3><span class="price">285 ₴</span></div>
+                        <p class="ingredients">Слабосолений лосось, кіноа, боби едамаме, чука, соус унагі.</p><span class="weight">320 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="main">
+                    <div class="card-img"><img src="https://xn--90a1af.xn--80ajbunbdccggclhh1a6d.xn--p1ai/wp-content/uploads/2022/01/unnamed-file-5.jpg" alt="Паста"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Паста Карбонара</h3><span class="price">220 ₴</span></div>
+                        <p class="ingredients">Паста, бекон, сир пармезан, густий яєчний жовток.</p><span class="weight">300 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="main">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=600" alt="Стейк"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Стейк із курки</h3><span class="price">260 ₴</span></div>
+                        <p class="ingredients">Куряче філе на грилі, овочі гриль, вершковий соус.</p><span class="weight">350 г</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-item-category="desserts">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1541832676-9b763b0239ab?q=80&w=600" alt="Сирники"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Фірмові сирники</h3><span class="price">170 ₴</span></div>
+                        <p class="ingredients">Ніжний фермерський сир, сметана, ягідний кюлі, м'ята.</p><span class="weight">250 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="desserts">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=600" alt="Млинці"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Тонкі блінчики</h3><span class="price">150 ₴</span></div>
+                        <p class="ingredients">Млинці, шоколадний топінг, шматочки банана та лохина.</p><span class="weight">280 г</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="desserts">
+                    <div class="card-img"><img src="https://assets.dots.live/misteram-public/0194a83f-72d2-7078-9d0b-348af94b7cf2-826x0.png" alt="Круасан"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Мигдалевий круасан</h3><span class="price">120 ₴</span></div>
+                        <p class="ingredients">Французький круасан із заварним кремом та мигдалем.</p><span class="weight">150 г</span>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-item-category="drinks">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=600" alt="Лимонад"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Цитрусовий лимонад</h3><span class="price">95 ₴</span></div>
+                        <p class="ingredients">Сік лимона та апельсина, свіжа м'ята, сироп, лід.</p><span class="weight">400 мл</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="drinks">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?q=80&w=600" alt="Капучино"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Капучино</h3><span class="price">75 ₴</span></div>
+                        <p class="ingredients">Еспресо (100% Арабіка) та збите гаряче молоко з пінкою.</p><span class="weight">250 мл</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-item-category="drinks">
+                    <div class="card-img"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?q=80&w=600" alt="Латте"></div>
+                    <div class="card-info">
+                        <div class="card-title-price"><h3>Ніжне Латте</h3><span class="price">85 ₴</span></div>
+                        <p class="ingredients">Велика порція молока, ароматне еспресо, карамельний сироп.</p><span class="weight">350 мл</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo"><a href="index.html">CaféHaus</a></div>
+                    <p>Твоє улюблене міське кафе з найкращою атмосферою.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Графік роботи</h3>
+                    <p>Будні: 08:00 - 21:00</p>
+                    <p>Вихідні: 09:00 - 22:00</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакти</h3>
+                    <p>вул. Кавова, 33</p>
+                    <p>+380 93 270 78 22</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CaféHaus. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
