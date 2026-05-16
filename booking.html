@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaféHaus | Бронювання</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">CaféHaus</a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="booking.html" class="active">Бронювання</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="booking.html" class="btn btn-secondary">Замовити стіл</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="booking-section" style="padding-top: 140px; min-height: 80vh;">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Забронювати стіл</h2>
+                    <p>Заповніть форму, і ми підготуємо для вас найкраще місце.</p>
+                    <div class="contact-shorts">
+                        <p><strong>Телефон:</strong> +380 93 270 78 22</p>
+                        <p><strong>Адреса:</strong> вул. Кавова, 33</p>
+                    </div>
+                </div>
+                
+                <form class="booking-form" id="cafeBookingForm" onsubmit="alert('Ваш стіл успішно заброньовано! Ми зателефонуємо вам для підтвердження.'); return false;">
+                    <div class="form-group">
+                        <label for="userName">Ваше ім'я</label>
+                        <input type="text" id="userName" placeholder="Введіть ім'я" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="userPhone">Номер телефону</label>
+                        <input type="tel" id="userPhone" placeholder="+380..." required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bookDate">Дата візиту</label>
+                            <input type="date" id="bookDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bookTime">Бажаний час</label>
+                            <input type="time" id="bookTime" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Підтвердити стіл</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo"><a href="index.html">CaféHaus</a></div>
+                    <p>Твоє улюблене міське кафе з найкращою атмосферою.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Графік роботи</h3>
+                    <p>Будні: 08:00 - 21:00</p>
+                    <p>Вихідні: 09:00 - 22:00</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Контакти</h3>
+                    <p>вул. Кавова, 33</p>
+                    <p>+380 93 270 78 22</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CaféHaus. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
